@@ -1,0 +1,26 @@
+{
+  "name": "meal-app",
+  "version": "1.0.0",
+  "description": "Django App for Automatic shopping list creation and meal planner",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "tailwind": "npx @tailwindcss/cli -i ./static/css/input.css -o ./static/css/output.css --watch"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/JacobPrograms2022/meal-app.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/JacobPrograms2022/meal-app/issues"
+  },
+  "homepage": "https://github.com/JacobPrograms2022/meal-app#readme",
+  "dependencies": {
+    "@tailwindcss/cli": "^4.3.0",
+    "tailwindcss": "^4.3.0"
+  }
+}
